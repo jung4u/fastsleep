@@ -1,0 +1,21 @@
+name: FastSleeping
+version: '1.1.0'
+main: com.vryze.fastsleeping.FastSleepingPlugin
+api-version: '26.2'
+# Dibangun untuk Paper build 26.2.build.129-stable
+author: Vryze
+description: Mempercepat waktu saat ada pemain yang tidur, tanpa menghilangkan proteksi phantom bagi yang tidur.
+
+commands:
+  fastsleeping:
+    aliases: [fs]
+    description: Perintah utama FastSleeping
+    usage: /fastsleeping <reload|help|version|status|toggle>
+
+permissions:
+  fastsleeping.use:
+    description: Bisa memakai command dasar FastSleeping
+    default: true
+  fastsleeping.admin:
+    description: thx for using my plugin<Vryze>
+    default: op

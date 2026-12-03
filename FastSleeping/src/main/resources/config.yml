@@ -1,0 +1,22 @@
+# FastSleeping config
+worlds:
+  - world
+
+duration:
+  base-seconds: 120       # rekomendasi:120
+  scale-factor: 0.5       # rekomendasi:0.5
+  min-seconds: 10         # rekomendasi:10
+  max-step-per-tick: 150  # rekomendasi:150
+
+bossbar:
+  enabled: true
+  text: "Ada yang tidur, waktu dipercepat"
+  color: BLUE             # PINK, BLUE, RED, GREEN, YELLOW, PURPLE, WHITE
+  style: SOLID            # SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, SEGMENTED_20
+  smoothing-factor: 0.15  # 0-1, makin kecil makin halus tapi makin lambat respon
+
+weather:
+  clear-on-morning: true
+
+logging:
+  enabled: true
